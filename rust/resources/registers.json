@@ -1,0 +1,368 @@
+[
+  {
+    "address": 25201,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "WorkStateNo"
+  },
+  {
+    "address": 25202,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "AcVoltageGrade"
+  },
+  {
+    "address": 25203,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "RatedPower"
+  },
+  {
+    "address": 25205,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "BatteryVoltage"
+  },
+  {
+    "address": 25206,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "InverterVoltage"
+  },
+  {
+    "address": 25207,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "GridVoltage"
+  },
+  {
+    "address": 25208,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "BusVoltage"
+  },
+  {
+    "address": 25209,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "ControlCurrent"
+  },
+  {
+    "address": 25210,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "InverterCurrent"
+  },
+  {
+    "address": 25211,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "GridCurrent"
+  },
+  {
+    "address": 25212,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "LoadCurrent"
+  },
+  {
+    "address": 25213,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "PInverter"
+  },
+  {
+    "address": 25214,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "PGrid"
+  },
+  {
+    "address": 25215,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "PLoad"
+  },
+  {
+    "address": 25216,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "LoadPercent"
+  },
+  {
+    "address": 25217,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "SInverter"
+  },
+  {
+    "address": 25218,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "SGrid"
+  },
+  {
+    "address": 25219,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Sload"
+  },
+  {
+    "address": 25221,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Qinverter"
+  },
+  {
+    "address": 25222,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Qgrid"
+  },
+  {
+    "address": 25223,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Qload"
+  },
+  {
+    "address": 25225,
+    "scale": 0.01,
+    "signed": true,
+    "original_name": "InverterFrequency"
+  },
+  {
+    "address": 25226,
+    "scale": 0.01,
+    "signed": true,
+    "original_name": "GridFrequency"
+  },
+  {
+    "address": 25229,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "InverterMaxNumber"
+  },
+  {
+    "address": 25230,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "CombineType"
+  },
+  {
+    "address": 25231,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "InverterNumber"
+  },
+  {
+    "address": 25233,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "AcRadiatorTemp"
+  },
+  {
+    "address": 25234,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "TransformerTemp"
+  },
+  {
+    "address": 25235,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "DcRadiatorTemp"
+  },
+  {
+    "address": 25237,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "InverterRelayStateNo"
+  },
+  {
+    "address": 25238,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "GridRelayStateNo"
+  },
+  {
+    "address": 25239,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "LoadRelayStateNo"
+  },
+  {
+    "address": 25240,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "NLineRelayStateNo"
+  },
+  {
+    "address": 25241,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "DcRelayStateNo"
+  },
+  {
+    "address": 25242,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "EarthRelayStateNo"
+  },
+  {
+    "address": 25261,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Error1"
+  },
+  {
+    "address": 25262,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Error2"
+  },
+  {
+    "address": 25263,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Error3"
+  },
+  {
+    "address": 25265,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Warning1"
+  },
+  {
+    "address": 25266,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "Warning2"
+  },
+  {
+    "address": 25273,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "BattPower"
+  },
+  {
+    "address": 25274,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "BattCurrent"
+  },
+  {
+    "address": 25275,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "BattVoltageGrade"
+  },
+  {
+    "address": 25277,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "RatedPowerW"
+  },
+  {
+    "address": 25278,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "CommunicationProtocalEdition"
+  },
+  {
+    "address": 25279,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ArrowFlag"
+  },
+  {
+    "address": 15201,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ChrWorkstateNo"
+  },
+  {
+    "address": 15202,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "MpptStateNo"
+  },
+  {
+    "address": 15203,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ChargingStateNo"
+  },
+  {
+    "address": 15205,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "PvVoltage"
+  },
+  {
+    "address": 15206,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "ChrBatteryVoltage"
+  },
+  {
+    "address": 15207,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "ChargerCurrent"
+  },
+  {
+    "address": 15208,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ChargerPower"
+  },
+  {
+    "address": 15209,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "RadiatorTemp"
+  },
+  {
+    "address": 15210,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ExternalTemp"
+  },
+  {
+    "address": 15211,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "BatteryRelayNo"
+  },
+  {
+    "address": 15212,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "PvRelayNo"
+  },
+  {
+    "address": 15213,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ChrError1"
+  },
+  {
+    "address": 15214,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "ChrWarning1"
+  },
+  {
+    "address": 15215,
+    "scale": 1.0,
+    "signed": true,
+    "original_name": "BattVolGrade"
+  },
+  {
+    "address": 15216,
+    "scale": 0.1,
+    "signed": true,
+    "original_name": "RatedCurrent"
+  }
+]

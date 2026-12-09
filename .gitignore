@@ -1,0 +1,29 @@
+# Original third-party installers and extracted application artifacts
+*.exe
+*.EXE
+*.dll
+*.pdb
+*.msi
+*.cab
+/readme.txt
+**/recovered/
+
+# Build and Python environment artifacts
+**/target/
+**/.venv/
+**/__pycache__/
+**/*.egg-info/
+**/build/
+**/dist/
+*.pyc
+
+# Local runtime captures, logs and credentials
+/rust/docs/hardware-validation*.json
+/linux/docs/hardware-validation*.json
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+*.swp

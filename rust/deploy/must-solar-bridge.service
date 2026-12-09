@@ -1,0 +1,21 @@
+[Unit]
+Description=MUST Solar Bridge
+After=network.target
+
+[Service]
+Type=simple
+# Replace USER and the adapter ID before installing this template.
+User=USER
+SupplementaryGroups=dialout
+WorkingDirectory=/opt/must-solar-bridge
+ExecStart=/opt/must-solar-bridge/must-solar-bridge serve --port /dev/serial/by-id/REPLACE_WITH_ADAPTER_ID --mode listen
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

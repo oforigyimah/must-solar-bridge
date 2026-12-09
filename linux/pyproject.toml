@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar-monitor-linux"
+version = "0.1.0"
+description = "Read-only MUST PH18/PV18 telemetry recovered from SolarPowerMonitor 2.2.81"
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5,<4"]
+
+[project.scripts]
+solar-monitor = "solar_monitor.cli:main"
+
+[tool.setuptools.package-data]
+solar_monitor = ["registers.json"]
+
+[tool.setuptools.packages.find]
+include = ["solar_monitor*"]

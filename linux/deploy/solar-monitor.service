@@ -1,0 +1,21 @@
+[Unit]
+Description=MUST Solar read-only live telemetry
+After=network.target
+
+[Service]
+Type=simple
+# Replace USER, installation path, and adapter ID before installing this example.
+User=USER
+SupplementaryGroups=dialout
+WorkingDirectory=/opt/solar-monitor
+ExecStart=/opt/solar-monitor/.venv/bin/solar-monitor serve --port /dev/serial/by-id/REPLACE_WITH_ADAPTER_ID --baud 19200 --slave 4
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
